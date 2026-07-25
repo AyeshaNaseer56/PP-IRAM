@@ -1,0 +1,23 @@
+h1{ text-align: center;
+    color: rgb(86, 124, 68);
+    background-color: #FF937E4D;
+    font-size: 50px;
+
+}
+body{
+    color:#FF5555 ;
+      background-color: #C1E59F80;
+    text-align: center;
+}
+form{
+
+    text-align: center;
+}
+table{
+    margin-left: auto;
+    margin-right: auto;
+}
+button{
+    color: rgb(86, 124, 68);
+    cursor: progress;
+}

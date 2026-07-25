@@ -1,0 +1,41 @@
+body{
+    background-color: #C1E59F80;
+}
+h3{
+    text-align: center;
+    color: rgb(86, 124, 68);
+    background-color: #FF937E4D;
+   
+    font-size: 50px;
+}
+ul{
+      color: #FF5555;
+      word-spacing: 10px;
+     
+}
+li{
+    color: rgb(86, 124, 68);
+
+}
+a{
+    color: rgb(86, 124, 68);
+}
+footer{
+    color: rgb(86, 124, 68);
+    text-decoration: underline;
+}
+
+.highlight{
+    color: #f12b2b;
+}
+.one{
+    cursor: hand;
+}
+a{
+    text-decoration: none;
+    cursor: hand;
+}
+
+
+
+

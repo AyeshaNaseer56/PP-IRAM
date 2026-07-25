@@ -1,0 +1,100 @@
+
+.navbar {
+    background-color: #e20000;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* main */
+.main {
+    height: 400px;
+    
+    background-image: url("./william-boateng-1QbpuYgYScQ-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+      /* background_size img ko screen k according adjust kia h 
+      or position puri img ko show krny k lye (new terms) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-text {
+    background-color: rgba(27, 27, 27, 0.6);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.main-text button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #e4002b;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Menu */
+.main-menu {
+    padding: 40px;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid #ccc;
+    width: 200px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 75%;
+}
+
+.card:hover {
+    background-color: #e20000;
+    border: 3px solid black;
+
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
